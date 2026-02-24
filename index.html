@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appec Website</title>
+    <!-- css link main -->
+    <link rel="stylesheet" href="./Css/style.css">
+    <!-- responsive css -->
+    <link rel="stylesheet" href="./Css/responsive.css">
+    <!-- website icon -->
+    <link rel="shortcut icon" href="./Images/Logo/logo.png" type="image/x-icon">
+</head>
+
+<body id="body">
+
+    <!-- offline warning -->
+    <div id="offlineWarning" class="offlineWarning">
+        <span class="warn_icon" id="warnIcon">📡</span>
+        <div class="warn_content">
+            <div class="warn_title" id="warnTitle">No Connection</div>
+            <div class="warn_msg" id="warnMsg">You are currently offline. Some features may not work.</div>
+        </div>
+        <span class="status_dot"></span>
+    </div>
+
+
+
+    <div class="hero" id="hero">
+        <!-- Slider images -->
+        <div class="hero_slider" id="heroSlider">
+            <div class="hero_slide active" style="background-image:url('./Images/Web_images/College_appec.png')">
+                <div class="slide_caption">
+                    <h2>College Appec TSS</h2>
+                    <p>Excellence in Technical Secondary Education</p>
+                </div>
+            </div>
+            <div class="hero_slide" style="background-image:url('./Images/Web_images/Appec Student.png')">
+                <div class="slide_caption">
+                    <h2>Student Life</h2>
+                    <p>Nurturing bright minds for tomorrow</p>
+                </div>
+            </div>
+            <div class="hero_slide" style="background-image:url('./Images/Web_images/Appec Primary.png')">
+                <div class="slide_caption">
+                    <h2>Primary Section</h2>
+                    <p>Building foundations for lifelong learning</p>
+                </div>
+            </div>
+            <div class="hero_slide" style="background-image:url('./Images/Web_images/Master Image.png')">
+                <div class="slide_caption">
+                    <h2>Quality Education</h2>
+                    <p>Empowering future leaders of Rwanda</p>
+                </div>
+            </div>
+        </div>
+        <div class="overlay" id="overlay"></div>
+        <header>
+            <nav class="navbar dont_show" id="navbar">
+                <img src="./Images/Logo/logo.png" alt="Website Appec Logo">
+                <ul>
+                    <li><a href="./index.html">Home</a> </li>
+                    <li><a href="./Pages/About.html">About Us</a></li>
+                    <li><a href="./Pages/Service.html">Service</a></li>
+                    <li><a href="./Pages/Contact.html">Contact</a></li>
+                    <li><a href="./Pages/student_portal.html">Student Portal</a></li>
+                </ul>
+                <div class="menu">≡</div>
+            </nav>
+            <div class="welcome animate-slide-up">
+                <h1>Welcome To</h1>
+                <p>College Appec TSS Remera-Rukoma</p>
+            </div>
+        </header>
+        <!-- Slider dots -->
+        <div class="hero_dots" id="heroDots">
+            <span class="hero_dot active" data-index="0"></span>
+            <span class="hero_dot" data-index="1"></span>
+            <span class="hero_dot" data-index="2"></span>
+            <span class="hero_dot" data-index="3"></span>
+        </div>
+    </div>
+    <div id="card_message" class="card_message" style="display:none;">
+        <div class="card_header">
+            <span class="cookie_icon">🍪</span>
+            <h3>Cookie Preferences</h3>
+        </div>
+        <p>
+            We use cookies to keep you updated with the latest news from College Appec.
+            Your preference will be remembered for 30 days.
+            <a href="https://dev.to/olami_tech/understanding-cookies-what-they-are-how-they-work-and-why-they-matter-for-your-privacy-3fo2"
+                target="_blank" rel="noopener noreferrer">
+                Learn more →
+            </a>
+        </p>
+        <div class="buttons">
+            <button id="agreeBtn">✓ Accept</button>
+            <button id="ignoreBtn">Dismiss</button>
+        </div>
+    </div>
+
+    </div>
+
+
+    <div class="about_us" id="about_us">
+        <h1>About Us</h1>
+        <div class="about">
+
+            <p>College Appec Remera-Rukoma TSS is a Government Aided School located in Remera-Rukoma, Kamonyi District,
+                Rwanda. The
+                institution is known for its commitment to providing quality education and fostering a supportive
+                learning
+                environment for its students. With a focus on academic excellence and holistic development, College
+                Appec
+                offers a range of programs
+            <h1></h1>
+
+            <img src="./Images/Web_images/Appec Door Gate.png" alt="College Appec Front Gate">
+
+        </div>
+    </div>
+
+    <div class="service" id="service">
+        <div class="head">
+            <h1>Services</h1>
+            <div class="partners">
+                <p>We provide excellent education to scholar's preparing them to be future elites in the following
+                    trades</p>
+            </div>
+        </div>
+        <div class="cards">
+            <div class="card software">
+                <img src="./Images/Web_images/swd.png" alt="Software Dev Image">
+                <div class="card_overlay">
+                    <abbr title="Software Development">
+                        <h2>SWD</h2>
+                    </abbr>
+                    <p>Software Development</p>
+                    <a href="./Pages/Service.html#swd" class="more_info_btn">More Information</a>
+                </div>
+            </div>
+            <div class="card bulding">
+                <img src="./Images/Web_images/bdc.png" alt="Building and construction image">
+                <div class="card_overlay">
+                    <abbr title="Building & Construction">
+                        <h2>BDC</h2>
+                    </abbr>
+                    <p>Building & Construction</p>
+                    <a href="./Pages/Service.html#bdc" class="more_info_btn">More Information</a>
+                </div>
+            </div>
+            <div class="card computer">
+                <img src="./Images/Web_images/csa.png" alt="Computer system image">
+                <div class="card_overlay">
+                    <abbr title="Computer System & Architecture">
+                        <h2>CSA</h2>
+                    </abbr>
+                    <p>Computer System & Architecture</p>
+                    <a href="./Pages/Service.html#csa" class="more_info_btn">More Information</a>
+                </div>
+            </div>
+            <div class="card accounting">
+                <img src="./Images/Web_images/acc.png" alt="Accounting image">
+                <div class="card_overlay">
+                    <abbr title="Accounting">
+                        <h2>Accounting</h2>
+                    </abbr>
+                    <p>Accounting & Finance</p>
+                    <a href="./Pages/Service.html#accounting" class="more_info_btn">More Information</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- add right information -->
+    <div class="school_number">
+        <span class="tittle">OUR NUMBERS</span>
+        <h1 class="subtittle">Lets Get To Numbers</h1>
+        <div class="numbers">
+            <span>5+ <p>Years Of Foundation</p></span>
+            <span>8+ <p>Stockholders & Partners</p></span>
+            <span>180+ <p>Student Completed</p></span>
+            <span>50+ <p>Visible Project</p></span>
+        </div>
+    </div>
+    <div class="partners">
+        <h1>Stakeholders and partners</h1>
+        <p>Our stakeholders and partners play a crucial role in our mission to drive innovation and deliver impactful
+            solutions. We value their trust, collaboration, and shared commitment to excellence.</p>
+
+        <div class="partners_image">
+            <img src="./Images/Logo/Coat_of_arms_of_Rwanda.png" alt="Court of Arm Logo">
+            <img src="./Images/Logo/RTB_logo.jpeg" alt="RTB_logo">
+            <img src="./Images/Logo/nesalogo.png" alt="nesa_logo">
+            <img src="./Images/Logo/minict_1.png" alt="minict_logo">
+            <img src="./Images/Logo/mineduc_1.png" alt="mineduc_logo">
+
+        </div>
+    </div>
+    <!-- add more element after this comment -->
+
+
+
+    <div class="footer">
+
+        <div class="social_media">
+            <h3>Social Media</h3>
+            <div class="line"></div>
+            <a href="https://facebook.com/" target="_blank"><p><img src="./Images/icons/facebook-brands-solid-full.svg" alt="Facebook">Facebook</p></a>
+            <a href="http://instagram.com/" target="_blank" rel="noopener noreferrer"><p><img src="./Images/icons/instagram-brands-solid-full.svg" alt="Instagram">Instagram</p></a>
+            <a href="http://twitter.com/" target="_blank" rel="noopener noreferrer"><p><img src="./Images/icons/x-twitter-brands-solid-full.svg" alt="X-twitter">X-twitter</p></a>
+            <a href="http://instagram.com/" target="_blank" rel="noopener noreferrer"><p><img src="./Images/icons/whatsapp-brands-solid-full.svg" alt="Whatsapp">Whatsapp</p></a>
+            <p><img src="./Images/icons/youtube-brands-solid-full.svg" alt="YouTube">YouTube</p>
+            <p><img src="./Images/icons/tiktok-brands-solid-full.svg" alt="Tiktok">Tiktok</p>
+            <p><img src="./Images/icons/envelope-solid-full.svg" alt="Email">Email</p>
+            <p><img src="./Images/icons/phone-solid-full.svg" alt="Tel">Telephone</p>
+        </div>
+
+        <div class="quick_links">
+            <h3>Quick Links</h3>
+            <div class="line"></div>
+            <a href="#hero">Home</a>
+            <a href="#about_us">About Us</a>
+            <a href="#service">Service</a>
+            <a href="#contact">Contact Us</a>
+            <a href="./Pages/About.html">Admission</a>
+            <a href="./Pages/student_portal.html">Student Portal</a>
+        </div>
+        <div class="map">
+            <h3>Location</h3>
+            <div class="line"></div>
+            <div class="map_container">
+               <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3987.515150115828!2d29.900403773849984!3d-1.9469059980354333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19dcbbc05eef8543%3A0xa5be15c3fc175083!2sCollege%20APPEC%20remera%20rukoma!5e0!3m2!1sen!2srw!4v1771907225806!5m2!1sen!2srw" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </div>
+
+<a href="#hero" id="scroll" ><button id="button_scroll">↑</button></a>
+
+
+
+
+
+
+
+
+
+
+    <!-- menu bar javascript && increase size js -->
+    <script src="./Javascript/menu_bar.js"></script>
+    <!-- main js -->
+    <script src="./Javascript/index.js"></script>
+    <!-- offline javascript -->
+    <script src="./Javascript/offline.js"></script>
+
+    <!-- Three.js import throught cdn -->
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.180.0/three.tsl.js"></script> blocking access -->
+
+    <!-- hide box js -->
+    <script src="./Javascript/hide_box.js"></script>
+
+
+</body>
+
+</html>
